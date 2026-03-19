@@ -1,0 +1,47 @@
+/* 전역 폰트: Noto Sans KR (PRD 4조 폰트 정책) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* Ant Design 레이아웃 커스텀 */
+.ant-layout-sider {
+  background: #001529 !important;
+}
+
+.logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.site-layout-content {
+  padding: 24px;
+  min-height: calc(100vh - 64px);
+}
+
+/* 드래그 앤 드롭 업로드 영역 */
+.upload-dragger {
+  padding: 40px;
+  border: 2px dashed #d9d9d9;
+  border-radius: 12px;
+  background: #fafafa;
+  text-align: center;
+  transition: border-color 0.3s;
+}
+
+.upload-dragger:hover {
+  border-color: #1677ff;
+}
